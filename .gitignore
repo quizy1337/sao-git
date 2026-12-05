@@ -1,0 +1,48 @@
+# ---------------------------------------------------------------------------
+# Unreal Engine вЂ” СЃРіРµРЅРµСЂРёСЂРѕРІР°РЅРЅРѕРµ, РІ git РЅРµ РЅСѓР¶РЅРѕ
+# ---------------------------------------------------------------------------
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+.vs/
+.vscode/
+
+# РџСЂРѕРµРєС‚РЅС‹Рµ С„Р°Р№Р»С‹, РєРѕС‚РѕСЂС‹Рµ РіРµРЅРµСЂРёСЂСѓРµС‚ UE
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+*.code-workspace
+*.uproject.user
+*.uproject.dir
+*.opensource
+
+# РњСѓСЃРѕСЂ СЃР±РѕСЂРєРё
+*.patch_*.exe
+*.patch_*.exp
+*.patch_*.lib
+*.patch_*.pdb
+*.pdb
+*.obj
+*.o
+*.dll
+*.exe
+*.lib
+*.exp
+# Артефакты фоновых ревью DSH
+/.dsh-review/
+
+# Python: кэш байткода не храним в git (Issue 2)
+__pycache__/
+*.py[cod]
+Tools/shield/*.blend1
+Tools/shield/*_log.txt

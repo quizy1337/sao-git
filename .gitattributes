@@ -1,0 +1,3 @@
+# Unreal config files are written by the editor with CRLF; keep that so diffs
+# show only semantic changes instead of whole-file line-ending churn.
+Config/*.ini text eol=crlf
